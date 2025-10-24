@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Poster generativo SMG</title>
+  <link rel="stylesheet" href="estilos.css" />
+  
+  
+   
+</head>
+<body>
+  <header class="container">
+    <h1>POSTER GENERATIVO</h1>
+    <h2 class="subtitol">HTML + CSS + p5.js</h2>
+  </header>
+
+  <main class="container">
+    <section class="contingut">
+      <pEste es un proyecto de p5.js: pasa el ratón por el lienzo y utiliza el teclado para interactuar.</p>
+      <ul>
+        <li><strong>B</strong>: commuta estela</li>
+        <li><strong>M</strong>: commuta mode nocturn</li>
+        <li><strong>S</strong>: desa PNG</li>
+        <li><strong>Rueda el raton</strong>: canvio de diametro</li>
+      </ul>
+    </section>
+
+    <!-- Barra de botons (DOM) -->
+    <div id="barra-controles" class="barra">
+      <button id="botonCambiarPaleta">Canviar paleta</button>
+      <button id="botonLimpiar">Limpiar</button>
+      <button id="botonGuardar">Guardar PNG</button>
+      <button id="activarsonido">Activar micro</button>
+
+    </div>
+
+    <!-- Contenidor per al llenç de p5 -->
+    <div id="contenedor-p5" class="lienzo"></div>
+  </main>
+
+  <footer class="container peu">
+    <small>Projecte de prova per a GitHub Pages</small>
+  </footer>
+<!-- p5.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js">
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.9/lib/addons/p5.sound.min.js">
+  </script>
+  <script src="sketch.js"></script>
+</body>
+</html>
